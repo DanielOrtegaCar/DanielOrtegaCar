@@ -2,7 +2,7 @@
 
 # Daniel Ortega Carcamo
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=4285F4&center=true&width=500&lines=R%26D+Engineer+%40+Forestal+Arauco;Geospatial+AI+%26+Computer+Vision;Google+Cloud+%7C+MLOps+%7C+LiDAR;National+AI+Award+Winner+%F0%9F%8F%86)](https://github.com/DanielOrtegaCar)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=4285F4&center=true&width=500&lines=R%26D+Engineer+%40+Forestal+Arauco;Geospatial+AI+%26+Computer+Vision;LiDAR+%7C+Satellite+%7C+Hyperspectral;AI+Agents+%26+MCP+Tools)](https://github.com/DanielOrtegaCar)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=DanielOrtegaCar&color=4285F4&style=flat-square&label=Profile+Views)](https://github.com/DanielOrtegaCar)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/daniel-antonio-ortega-carcamo)
@@ -14,11 +14,11 @@
 
 ## 🚀 About Me
 
-Computer engineer specializing in **geospatial AI, computer vision, and cloud-native solutions**. Currently leading R&D at **Forestal Arauco**, where applied AI has delivered measurable impact at industrial scale.
+**Geospatial AI & Data Engineer.** I build computer vision and geospatial data systems for forest management at **Forestal Arauco**, from drone, LiDAR, satellite, and hyperspectral capture to results used in the field. I work across the full cycle: data and labels, training, validation against field measurements, containers, and execution on Google Cloud. I also build **AI agents and MCP tools** that answer questions about forestry data in natural language.
 
 | | |
 |---|---|
-| 🏆 **2 National Awards** | Premio Chile PotencIA 2026 · Roberto Ovalle Aguirre |
+| 🏆 **Awards** | Premio Chile PotencIA 2025 (team) · Roberto Ovalle Aguirre |
 | 🎓 **MSc Computer Science** | Universidad de Concepción |
 | ☁️ **3 Google Cloud Certs** | Digital Leader · ACE · Professional ML Engineer |
 | 📍 **Location** | Chiloé, Chile |
@@ -28,33 +28,19 @@ Computer engineer specializing in **geospatial AI, computer vision, and cloud-na
 
 ## 🏆 Achievements
 
-<table>
-<tr>
-<td width="50%">
+### 🥇 Premio Chile PotencIA 2025
+**National AI Award — 1st Place, Large Enterprises** _(team award)_
 
-### 🥇 Premio Chile PotencIA 2026
-**National AI Award — 1st Place, Large Enterprises**
+Member of the **Harvest Quality** team at Forestal Arauco, and accepted the award on the project's behalf. The system uses **drones + deep learning** to identify and measure commercial timber left on the ground after harvest.
 
-Harvest quality management using **drones + deep learning** at Forestal Arauco:
-- 📈 **+37% harvest quality improvement**
-- 🌲 **60,000+ m³** commercial timber recovered
-- 💰 **~USD 7M** in recovered value
+Team results:
+- 📉 **37% less** commercial timber waste on average
+- 🌲 **60,000+ m³** of commercial timber recovered
 
 [→ Read about the award](https://www.latercera.com/tendencias/noticia/como-la-ia-esta-mejorando-chile-los-4-ganadores-del-premio-nacional-de-inteligencia-artificial/)
 
-</td>
-<td width="50%">
-
 ### 🥇 Roberto Ovalle Aguirre Award
-**Instituto de Ingenieros de Chile**
-
-Excellence award from Chile's Institute of Engineers recognizing outstanding engineering work.
-
-[→ View award](https://www.iing.cl/wp-content/uploads/2022/10/Premiados-ROA-todos-al-2022.xlsx-copia.pdf)
-
-</td>
-</tr>
-</table>
+**Instituto de Ingenieros de Chile** · [→ View award](https://www.iing.cl/wp-content/uploads/2022/10/Premiados-ROA-todos-al-2022.xlsx-copia.pdf)
 
 ---
 
@@ -63,11 +49,14 @@ Excellence award from Chile's Institute of Engineers recognizing outstanding eng
 **AI / Machine Learning**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
+**Generative AI & Agents**  
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
 **Cloud & DevOps**  
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white) ![Vertex AI](https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Argo](https://img.shields.io/badge/Argo-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
 
 **Geospatial**  
-![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white) ![ArcGIS](https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=esri&logoColor=white)
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white) ![ArcGIS](https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=esri&logoColor=white) ![GDAL](https://img.shields.io/badge/GDAL-5CAE58?style=for-the-badge&logo=gdal&logoColor=white) ![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=for-the-badge&logo=geopandas&logoColor=white) ![Google Earth Engine](https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge&logo=googleearthengine&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
 
 ---
 
@@ -97,7 +86,7 @@ Excellence award from Chile's Institute of Engineers recognizing outstanding eng
 ## 💼 Professional Experience
 
 **🔬 R&D Engineer — Forestal Arauco** `2021 – Present`  
-Leading AI, cloud, and geospatial projects. Built award-winning harvest quality system (Premio Chile PotencIA 2026).
+Computer vision, LiDAR, remote sensing, and AI agents for forest management, from data preparation to deployment on Google Cloud. Member of the team that won Premio Chile PotencIA 2025.
 
 **🔬 R&D Consultant — Forestal Arauco** `2019 – 2021`  
 Computer vision algorithms and automated GIS workflows.
@@ -112,13 +101,31 @@ Shift management system with C# and SQL Server.
 
 ## 📂 Highlighted Projects
 
-- 🛰️ **Harvest Quality Management** _(Premio Chile PotencIA 2026)_ — Drones + deep learning, +37% quality, 60k+ m³ recovered.
-- 🌈 **Hyperspectral & Multispectral Image Analysis** — Supervised classification of forest imagery.
-- 🌳 **LiDAR Data Analysis** — Understory vegetation metrics from point clouds.
-- ☁️ **Cloud-Based ML Pipelines** — Kubernetes + Argo Workflows on GCP.
-- 🏞️ **Geoprocess Automation** — DEM correction, raster compression, optimized loading.
-- 📑 **Automated PDF Reporting** — Multi-API data pipelines to production reports.
-- 🌐 **Immigration News Web Scraping** — Structured datasets for geopolitical analysis.
+**Drone & computer vision**
+- 🪵 **Log Pile Measurement** — Instance segmentation (RF-DETR, Mask R-CNN) to detect piles and estimate volume and log diameter from drone imagery.
+- 🏆 **Harvest Quality** _(Premio Chile PotencIA 2025, team project)_ — Waste reporting, data integration, and flight automation.
+- 🛰️ **Drone Image Volumetric Estimation** — Image segmentation recovering 1–3% of harvest volume (~USD 7M).
+
+**LiDAR**
+- 🌲 **Tree-by-Tree Inventory** — Re-engineered a point cloud pipeline, adapted it to the cloud, and validated it against field plots.
+- 📡 **DJI Zenmuse L1/L3 Processor** — Raw sensor data to georeferenced point clouds and terrain models, without DJI Terra.
+- 🛣️ **Forest Road Detection** — U-Net segmentation of roads under the canopy, using terrain relief alone.
+- 🌿 **Understory Index** — Understory occupancy metrics from point clouds, accelerated with Numba.
+
+**Satellite & hyperspectral**
+- 🌍 **Plantation Anomaly Detection** — Sentinel-2 time series compared with each pixel's expected seasonal cycle.
+- 🌈 **Hyperspectral Processing** — Raw VNIR/SWIR data to reflectance: calibration, atmospheric correction, and mosaicking.
+
+**AI agents & automation**
+- 🤖 **Forest Cartography Agent** — Main author of the first version: natural-language queries, spatial analysis, and maps with LangGraph, Claude, and DuckDB.
+- 🔌 **MCP Tools** — Contributed plantation, volume, and LiDAR coverage tools to a shared team platform.
+- 📰 **Newspaper Monitoring** — Daily extraction of legal notices with Document AI and Gemini.
+
+**Earlier work**
+- 🔄 **Data Ingestion Pipelines** — Python + Postman.
+- 📑 **Automated PDF Reporting** — Connected to multiple APIs.
+- 🏞️ **Geoprocess Automation** — DEM correction, compression, optimized loading.
+- 🌐 **Immigration News Web Scraping** — Structured datasets for analysis.
 
 ---
 
