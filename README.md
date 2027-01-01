@@ -1,6 +1,8 @@
-<img src="assets/banner.svg" width="100%" alt="Daniel Ortega, Computer Engineer, Geospatial AI. A forest drawn as a LiDAR point cloud, coloured by height.">
+<img src="assets/banner.svg" width="100%" alt="Daniel Ortega, Computer Engineer. I like to build software and automate things. A forest drawn as a LiDAR point cloud, coloured by height.">
 
-I'm a **computer engineer** who takes AI from prototype to production. At **Forestal Arauco** I design and build Python systems that turn drone, LiDAR, and satellite data into measurements people use in the field: data pipelines, model training, APIs, tests, containers, and automated jobs on Google Cloud. I also build AI agents and MCP tools that answer questions about complex data in natural language.
+I'm a **computer engineer**. I enjoy computing, building software, and **automating** work that people would otherwise do by hand.
+
+At **Forestal Arauco** I design and build Python systems that turn drone, LiDAR, and satellite data into measurements people use in the field: data pipelines, model training, APIs, tests, containers, and automated jobs on Google Cloud. I also build AI agents and MCP tools that answer questions about complex data in natural language.
 
 **[LinkedIn](https://www.linkedin.com/in/daniel-antonio-ortega-carcamo)** · **[Email](mailto:danielortegacarcamo@gmail.com)** · Chiloé, Chile
 
@@ -18,8 +20,9 @@ Also: **[Roberto Ovalle Aguirre Award](https://www.iing.cl/wp-content/uploads/20
 
 ## What I build
 
+- **Automation.** Jobs that run on a schedule or when new data arrives, from drone flights to daily newspapers.
 - **Data pipelines.** Resumable and cached processing of large point clouds, imagery, and GPS data.
-- **ML in production.** Training, evaluation, and containerized inference on Vertex AI, with event-driven and scheduled runs.
+- **ML in production.** Training, evaluation, and containerized inference on Vertex AI.
 - **Agents and APIs.** LangGraph agents, MCP servers, and FastAPI services over BigQuery and DuckDB.
 - **Performance and reliability.** Numba and GPU optimization, Pytest suites, and regression tests when rewriting legacy code.
 
@@ -109,4 +112,4 @@ Shift management system with C# and SQL Server.
 
 <img src="assets/terrain.svg" width="100%" alt="">
 
-Open to collaborating on AI, geospatial data, and cloud projects. **[Write to me](mailto:danielortegacarcamo@gmail.com)**.
+Open to projects in software development, automation, and AI, in any field. **[Write to me](mailto:danielortegacarcamo@gmail.com)**.
