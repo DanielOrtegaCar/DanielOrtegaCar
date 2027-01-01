@@ -1,6 +1,6 @@
-<img src="assets/banner.svg" width="100%" alt="Daniel Ortega, Geospatial AI and Data Engineer. A forest drawn as a LiDAR point cloud, coloured by height.">
+<img src="assets/banner.svg" width="100%" alt="Daniel Ortega, Computer Engineer, Geospatial AI. A forest drawn as a LiDAR point cloud, coloured by height.">
 
-I build computer vision and geospatial data systems for forest management at **Forestal Arauco**: from drone, LiDAR, satellite, and hyperspectral capture to results used in the field. I cover the full cycle, from labels and training to field validation and deployment on Google Cloud. I also build AI agents and MCP tools that answer questions about forestry data in natural language.
+I'm a **computer engineer** who takes AI from prototype to production. At **Forestal Arauco** I design and build Python systems that turn drone, LiDAR, and satellite data into measurements people use in the field: data pipelines, model training, APIs, tests, containers, and automated jobs on Google Cloud. I also build AI agents and MCP tools that answer questions about complex data in natural language.
 
 **[LinkedIn](https://www.linkedin.com/in/daniel-antonio-ortega-carcamo)** · **[Email](mailto:danielortegacarcamo@gmail.com)** · Chiloé, Chile
 
@@ -13,6 +13,15 @@ I build computer vision and geospatial data systems for forest management at **F
 | commercial timber waste, on average | commercial timber recovered |
 
 Also: **[Roberto Ovalle Aguirre Award](https://www.iing.cl/wp-content/uploads/2022/10/Premiados-ROA-todos-al-2022.xlsx-copia.pdf)**, Instituto de Ingenieros de Chile.
+
+<img src="assets/terrain.svg" width="100%" alt="">
+
+## What I build
+
+- **Data pipelines.** Resumable and cached processing of large point clouds, imagery, and GPS data.
+- **ML in production.** Training, evaluation, and containerized inference on Vertex AI, with event-driven and scheduled runs.
+- **Agents and APIs.** LangGraph agents, MCP servers, and FastAPI services over BigQuery and DuckDB.
+- **Performance and reliability.** Numba and GPU optimization, Pytest suites, and regression tests when rewriting legacy code.
 
 <img src="assets/terrain.svg" width="100%" alt="">
 
@@ -56,15 +65,21 @@ Also: **[Roberto Ovalle Aguirre Award](https://www.iing.cl/wp-content/uploads/20
 
 ## Tools
 
-- **Vision and ML:** Python, PyTorch, TensorFlow, scikit-learn, Pandas, NumPy
-- **Geospatial:** GDAL, GeoPandas, QGIS, ArcGIS, Google Earth Engine, DuckDB
-- **Agents:** LangGraph, LangChain, MCP, FastAPI, Claude, Gemini
-- **Cloud:** Google Cloud, Vertex AI, BigQuery, Kubernetes, Docker, Argo
+- **Software:** Python, SQL, FastAPI, Pytest, Git, Docker, Podman
+- **Cloud:** Google Cloud, Vertex AI, Cloud Run, Cloud Functions, Kubernetes, Argo
+- **Data:** BigQuery, DuckDB, Parquet, Zarr, Pandas, NumPy, Numba
+- **AI:** PyTorch, TensorFlow, scikit-learn, LangGraph, LangChain, MCP, Claude, Gemini
+- **Geospatial:** GDAL, GeoPandas, QGIS, ArcGIS, Google Earth Engine
 
 ## Experience
 
 **R&D Engineer — Forestal Arauco** `2021 – Present`  
-Computer vision, LiDAR, remote sensing, and AI agents for forest management, from data preparation to deployment on Google Cloud. Member of the team that won Premio Chile PotencIA 2025.
+
+- Design and build computer vision and LiDAR pipelines in Python, from data preparation to containerized jobs on Vertex AI.
+- Automated cloud workflows with Cloud Run, Cloud Functions, and Cloud Scheduler.
+- Re-engineered an inherited LiDAR codebase: bug fixes, tests, version control, and GPU inference in the cloud.
+- Main author of the first version of an AI agent for forest cartography (LangGraph, FastAPI, DuckDB).
+- Member of the team that won Premio Chile PotencIA 2025.
 
 **R&D Consultant — Forestal Arauco** `2019 – 2021`  
 Computer vision algorithms and automated GIS workflows.
