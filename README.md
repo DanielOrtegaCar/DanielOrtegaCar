@@ -28,6 +28,16 @@ Also: **[Roberto Ovalle Aguirre Award](https://www.iing.cl/wp-content/uploads/20
 
 <img src="assets/terrain.svg" width="100%" alt="">
 
+## Try one: where to live in Concepción
+
+<a href="https://danielortegacar.github.io/dptos_conce/"><img src="assets/dptos_conce.jpg" width="100%" alt="Satellite map of Concepción with streets coloured by travel time, a route from an apartment to two destinations, and a panel with its costs and nearby services."></a>
+
+A web map that compares apartments by rent, travel time at each hour, and nearby schools, supermarkets, and pharmacies. Routes are computed in the browser over the OpenStreetMap street network, with no server. The listings and traffic levels shown are sample estimates, and the interface is in Spanish.
+
+**[Open the map](https://danielortegacar.github.io/dptos_conce/)** · **[Code](https://github.com/DanielOrtegaCar/dptos_conce)** (TypeScript, Leaflet, Python, GitHub Actions)
+
+<img src="assets/terrain.svg" width="100%" alt="">
+
 ## Work, from orbit to ground
 
 ### Satellite
