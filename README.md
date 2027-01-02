@@ -30,7 +30,7 @@ Also: **[Roberto Ovalle Aguirre Award](https://www.iing.cl/wp-content/uploads/20
 
 ## Projects you can open
 
-Personal projects built on open data about Chile. Each one runs in the browser with no server, and is tested and deployed with GitHub Actions.
+Personal projects built on public data about Chile. Each one runs in the browser with no server, and is tested and deployed with GitHub Actions.
 
 ### How much closer will a bridge bring Chiloé?
 
@@ -50,7 +50,7 @@ A simulator that compares today's ferry with the future Chacao Bridge. In the mo
 </tr>
 <tr>
 <td valign="top"><b>What a driving licence costs</b><br>Every municipality sets its own price. This pipeline finds the bylaws, reads them with OCR when scanned, and links each price to its source. 128 of 346 municipalities validated so far.<br><br><a href="https://danielortegacar.github.io/licencias-chile-db/">Open</a> · <a href="https://github.com/DanielOrtegaCar/licencias-chile-db">Code</a><br>Python, DuckDB, OCR</td>
-<td valign="top"><b>Chilean metal bands</b><br>3,922 bands by municipality, subgenre, and status, merged from open music databases, with the places that sound different from the rest of the country.<br><br><a href="https://danielortegacar.github.io/mapa-metal-chileno/">Open</a> · <a href="https://github.com/DanielOrtegaCar/mapa-metal-chileno">Code</a><br>Python, JavaScript, Leaflet</td>
+<td valign="top"><b>Chilean metal bands</b><br>3,922 bands by municipality, subgenre, and status, merged from public music databases, with the places that sound different from the rest of the country.<br><br><a href="https://danielortegacar.github.io/mapa-metal-chileno/">Open</a> · <a href="https://github.com/DanielOrtegaCar/mapa-metal-chileno">Code</a><br>Python, JavaScript, Leaflet</td>
 <td valign="top"><b>Where to live in Concepción</b><br>Compares apartments by rent, travel time at each hour, and nearby services. Listings and traffic are sample estimates.<br><br><a href="https://danielortegacar.github.io/dptos_conce/">Open</a> · <a href="https://github.com/DanielOrtegaCar/dptos_conce">Code</a><br>TypeScript, Leaflet, Python</td>
 </tr>
 </table>
