@@ -1,8 +1,12 @@
-<img src="assets/banner.svg" width="100%" alt="Daniel Ortega, Computer Engineer. I like to build software and automate things. A row of palafitos, the colourful stilt houses of Chiloé, reflected in the water.">
+<img src="assets/banner.svg" width="100%" alt="Daniel Ortega, Computer Engineer. Software, automation, and applied AI.">
 
 I'm a **computer engineer**. I enjoy computing, building software, and **automating** work that people would otherwise do by hand.
 
 At **Forestal Arauco** I design and build Python systems that turn drone, LiDAR, and satellite data into measurements people use in the field: data pipelines, model training, APIs, tests, containers, and automated jobs on Google Cloud. I also build AI agents and MCP tools that answer questions about complex data in natural language.
+
+**Main tools:** Python, SQL, FastAPI, Docker, Google Cloud, Vertex AI, PyTorch, LangGraph, BigQuery, DuckDB.
+
+Open to projects in software development, automation, and AI, in any field.
 
 **[LinkedIn](https://www.linkedin.com/in/daniel-antonio-ortega-carcamo)** · **[Email](mailto:danielortegacarcamo@gmail.com)** · Chiloé, Chile
 
@@ -15,18 +19,6 @@ At **Forestal Arauco** I design and build Python systems that turn drone, LiDAR,
 | commercial timber waste, on average | commercial timber recovered |
 
 Also: **[Roberto Ovalle Aguirre Award](https://www.iing.cl/wp-content/uploads/2022/10/Premiados-ROA-todos-al-2022.xlsx-copia.pdf)**, Instituto de Ingenieros de Chile.
-
-<img src="assets/tejuelas-1.svg" width="100%" alt="">
-
-## What I build
-
-- **Automation.** Jobs that run on a schedule or when new data arrives, from drone flights to daily newspapers.
-- **Data pipelines.** Resumable and cached processing of large point clouds, imagery, and GPS data.
-- **ML in production.** Training, evaluation, and containerized inference on Vertex AI.
-- **Agents and APIs.** LangGraph agents, MCP servers, and FastAPI services over BigQuery and DuckDB.
-- **Performance and reliability.** Numba and GPU optimization, Pytest suites, and regression tests when rewriting legacy code.
-
-<img src="assets/tejuelas-2.svg" width="100%" alt="">
 
 ## Projects you can open
 
@@ -55,7 +47,32 @@ A simulator that compares today's ferry with the future Chacao Bridge. In the mo
 </tr>
 </table>
 
-<img src="assets/tejuelas-3.svg" width="100%" alt="">
+## Experience
+
+**R&D Engineer — Forestal Arauco** `2021 – Present`  
+
+- Design and build computer vision and LiDAR pipelines in Python, from data preparation to containerized jobs on Vertex AI.
+- Automated cloud workflows with Cloud Run, Cloud Functions, and Cloud Scheduler.
+- Re-engineered an inherited LiDAR codebase: bug fixes, tests, version control, and GPU inference in the cloud.
+- Main author of the first version of an AI agent for forest cartography (LangGraph, FastAPI, DuckDB).
+- Member of the team that won Premio Chile PotencIA 2025.
+
+**R&D Consultant — Forestal Arauco** `2019 – 2021`  
+Computer vision algorithms and automated GIS workflows.
+
+**Independent Consultant** `2019 – 2020`  
+Web scraping and automated reporting on immigration news.
+
+**Internship — Sistemas Modulares de Computación SpA** `2018 – 2019`  
+Shift management system with C# and SQL Server.
+
+## What I build
+
+- **Automation.** Jobs that run on a schedule or when new data arrives, from drone flights to daily newspapers.
+- **Data pipelines.** Resumable and cached processing of large point clouds, imagery, and GPS data.
+- **ML in production.** Training, evaluation, and containerized inference on Vertex AI.
+- **Agents and APIs.** LangGraph agents, MCP servers, and FastAPI services over BigQuery and DuckDB.
+- **Performance and reliability.** Numba and GPU optimization, Pytest suites, and regression tests when rewriting legacy code.
 
 ## Work, from orbit to ground
 
@@ -93,8 +110,6 @@ A simulator that compares today's ferry with the future Chacao Bridge. In the mo
 
 </details>
 
-<img src="assets/tejuelas-4.svg" width="100%" alt="">
-
 ## Tools
 
 - **Software:** Python, SQL, FastAPI, Pytest, Git, Docker, Podman
@@ -102,25 +117,6 @@ A simulator that compares today's ferry with the future Chacao Bridge. In the mo
 - **Data:** BigQuery, DuckDB, Parquet, Zarr, Pandas, NumPy, Numba
 - **AI:** PyTorch, TensorFlow, scikit-learn, LangGraph, LangChain, MCP, Claude, Gemini
 - **Geospatial:** GDAL, GeoPandas, QGIS, ArcGIS, Google Earth Engine
-
-## Experience
-
-**R&D Engineer — Forestal Arauco** `2021 – Present`  
-
-- Design and build computer vision and LiDAR pipelines in Python, from data preparation to containerized jobs on Vertex AI.
-- Automated cloud workflows with Cloud Run, Cloud Functions, and Cloud Scheduler.
-- Re-engineered an inherited LiDAR codebase: bug fixes, tests, version control, and GPU inference in the cloud.
-- Main author of the first version of an AI agent for forest cartography (LangGraph, FastAPI, DuckDB).
-- Member of the team that won Premio Chile PotencIA 2025.
-
-**R&D Consultant — Forestal Arauco** `2019 – 2021`  
-Computer vision algorithms and automated GIS workflows.
-
-**Independent Consultant** `2019 – 2020`  
-Web scraping and automated reporting on immigration news.
-
-**Internship — Sistemas Modulares de Computación SpA** `2018 – 2019`  
-Shift management system with C# and SQL Server.
 
 ## Education
 
@@ -138,9 +134,3 @@ Shift management system with C# and SQL Server.
 - [DeepLearning.AI TensorFlow Developer](https://www.coursera.org/account/accomplishments/specialization/certificate/PGZEM3769UX3)
 - [Spatial Data Science and Applications](https://www.coursera.org/account/accomplishments/certificate/ZW3KNJPRQUEK)
 - [High-Performance Computing with Python 3.x](https://www.udemy.com/certificate/UC-819df40f-725d-4b29-a711-b56fc78e2144/)
-
-<img src="assets/tejuelas-1.svg" width="100%" alt="">
-
-Open to projects in software development, automation, and AI, in any field. **[Write to me](mailto:danielortegacarcamo@gmail.com)**.
-
-<img src="assets/lancha.svg" width="100%" alt="A lancha chilota, the traditional sailing boat of Chiloé, Chile.">
