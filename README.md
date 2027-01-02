@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Daniel Ortega, Computer Engineer. I like to build software and automate things. A forest drawn as a LiDAR point cloud, coloured by height.">
+<img src="assets/banner.svg" width="100%" alt="Daniel Ortega, Computer Engineer. I like to build software and automate things. A row of palafitos, the colourful stilt houses of Chiloé, reflected in the water.">
 
 I'm a **computer engineer**. I enjoy computing, building software, and **automating** work that people would otherwise do by hand.
 
@@ -16,7 +16,7 @@ At **Forestal Arauco** I design and build Python systems that turn drone, LiDAR,
 
 Also: **[Roberto Ovalle Aguirre Award](https://www.iing.cl/wp-content/uploads/2022/10/Premiados-ROA-todos-al-2022.xlsx-copia.pdf)**, Instituto de Ingenieros de Chile.
 
-<img src="assets/terrain.svg" width="100%" alt="">
+<img src="assets/tejuelas-1.svg" width="100%" alt="">
 
 ## What I build
 
@@ -26,7 +26,7 @@ Also: **[Roberto Ovalle Aguirre Award](https://www.iing.cl/wp-content/uploads/20
 - **Agents and APIs.** LangGraph agents, MCP servers, and FastAPI services over BigQuery and DuckDB.
 - **Performance and reliability.** Numba and GPU optimization, Pytest suites, and regression tests when rewriting legacy code.
 
-<img src="assets/terrain.svg" width="100%" alt="">
+<img src="assets/tejuelas-2.svg" width="100%" alt="">
 
 ## Projects you can open
 
@@ -55,7 +55,7 @@ A simulator that compares today's ferry with the future Chacao Bridge. In the mo
 </tr>
 </table>
 
-<img src="assets/terrain.svg" width="100%" alt="">
+<img src="assets/tejuelas-3.svg" width="100%" alt="">
 
 ## Work, from orbit to ground
 
@@ -93,7 +93,7 @@ A simulator that compares today's ferry with the future Chacao Bridge. In the mo
 
 </details>
 
-<img src="assets/terrain.svg" width="100%" alt="">
+<img src="assets/tejuelas-4.svg" width="100%" alt="">
 
 ## Tools
 
@@ -139,6 +139,8 @@ Shift management system with C# and SQL Server.
 - [Spatial Data Science and Applications](https://www.coursera.org/account/accomplishments/certificate/ZW3KNJPRQUEK)
 - [High-Performance Computing with Python 3.x](https://www.udemy.com/certificate/UC-819df40f-725d-4b29-a711-b56fc78e2144/)
 
-<img src="assets/terrain.svg" width="100%" alt="">
+<img src="assets/tejuelas-1.svg" width="100%" alt="">
 
 Open to projects in software development, automation, and AI, in any field. **[Write to me](mailto:danielortegacarcamo@gmail.com)**.
+
+<img src="assets/lancha.svg" width="100%" alt="A lancha chilota, the traditional sailing boat of Chiloé, Chile.">
