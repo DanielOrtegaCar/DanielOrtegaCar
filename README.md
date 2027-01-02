@@ -28,13 +28,32 @@ Also: **[Roberto Ovalle Aguirre Award](https://www.iing.cl/wp-content/uploads/20
 
 <img src="assets/terrain.svg" width="100%" alt="">
 
-## Try one: where to live in Concepción
+## Projects you can open
 
-<a href="https://danielortegacar.github.io/dptos_conce/"><img src="assets/dptos_conce.jpg" width="100%" alt="Satellite map of Concepción with streets coloured by travel time, a route from an apartment to two destinations, and a panel with its costs and nearby services."></a>
+Personal projects built on open data about Chile. Each one runs in the browser with no server, and is tested and deployed with GitHub Actions.
 
-A web map that compares apartments by rent, travel time at each hour, and nearby schools, supermarkets, and pharmacies. Routes are computed in the browser over the OpenStreetMap street network, with no server. The listings and traffic levels shown are sample estimates, and the interface is in Spanish.
+### How much closer will a bridge bring Chiloé?
 
-**[Open the map](https://danielortegacar.github.io/dptos_conce/)** · **[Code](https://github.com/DanielOrtegaCar/dptos_conce)** (TypeScript, Leaflet, Python, GitHub Actions)
+<a href="https://danielortegacar.github.io/chiloe-connectivity-observatory/en/"><img src="assets/chiloe.jpg" width="100%" alt="Map of Chiloé showing in ochre the people who would be within 90 minutes of Puerto Montt Hospital with the Chacao Bridge."></a>
+
+A simulator that compares today's ferry with the future Chacao Bridge. In the model, Puerto Montt to Castro drops from 3 h 23 min to 2 h 30 min, and 13,800 to 35,400 more people would live within 90 minutes of the regional hospital. It joins OpenStreetMap, the 2024 Census, and traffic counts, runs 2,000 simulations to measure uncertainty, and is checked against two routing engines.
+
+**[Open the simulator](https://danielortegacar.github.io/chiloe-connectivity-observatory/en/)** · **[Two-minute summary](https://danielortegacar.github.io/chiloe-connectivity-observatory/en/case.html)** · **[Code](https://github.com/DanielOrtegaCar/chiloe-connectivity-observatory)** (Python, DuckDB-Wasm, React, MapLibre)
+
+### More maps, in Spanish
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://danielortegacar.github.io/licencias-chile-db/"><img src="assets/licencias.jpg" width="100%" alt="Page that shows the price of a driving licence in each Chilean municipality."></a></td>
+<td width="33%" valign="top"><a href="https://danielortegacar.github.io/mapa-metal-chileno/"><img src="assets/metal.jpg" width="100%" alt="Map of Chile with one spike per municipality, as tall as its number of metal bands."></a></td>
+<td width="33%" valign="top"><a href="https://danielortegacar.github.io/dptos_conce/"><img src="assets/conce.jpg" width="100%" alt="Satellite map of Concepción with streets coloured by travel time and a route from an apartment."></a></td>
+</tr>
+<tr>
+<td valign="top"><b>What a driving licence costs</b><br>Every municipality sets its own price. This pipeline finds the bylaws, reads them with OCR when scanned, and links each price to its source. 128 of 346 municipalities validated so far.<br><br><a href="https://danielortegacar.github.io/licencias-chile-db/">Open</a> · <a href="https://github.com/DanielOrtegaCar/licencias-chile-db">Code</a><br>Python, DuckDB, OCR</td>
+<td valign="top"><b>Chilean metal bands</b><br>3,922 bands by municipality, subgenre, and status, merged from open music databases, with the places that sound different from the rest of the country.<br><br><a href="https://danielortegacar.github.io/mapa-metal-chileno/">Open</a> · <a href="https://github.com/DanielOrtegaCar/mapa-metal-chileno">Code</a><br>Python, JavaScript, Leaflet</td>
+<td valign="top"><b>Where to live in Concepción</b><br>Compares apartments by rent, travel time at each hour, and nearby services. Listings and traffic are sample estimates.<br><br><a href="https://danielortegacar.github.io/dptos_conce/">Open</a> · <a href="https://github.com/DanielOrtegaCar/dptos_conce">Code</a><br>TypeScript, Leaflet, Python</td>
+</tr>
+</table>
 
 <img src="assets/terrain.svg" width="100%" alt="">
 
